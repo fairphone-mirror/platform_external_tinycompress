@@ -28,6 +28,7 @@ cc_library_shared {
         "-Werror",
         "-Wno-macro-redefined",
         "-Wno-unused-function",
+        "-DENABLE_EXTENDED_COMPRESS_FORMAT"
     ],
     export_include_dirs: ["include"],
     srcs: [
